@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* Main App Card */
+.app {
+    width: 520px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Create Day Section */
+.day-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.day-form input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.day-form button {
+    padding: 10px 14px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.day-form button:hover {
+    background: #5a67d8;
+}
+
+/* Day Card */
+.day {
+    background: #f9fafc;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid #667eea;
+}
+
+/* Date Heading */
+.day h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+/* Task Input Row */
+.task-input {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.task-input button {
+    padding: 8px 12px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.task-input button:hover {
+    background: #218838;
+}
+
+/* Task Item */
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.task:hover {
+    transform: scale(1.01);
+}
+
+/* Task Text */
+.task span {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Task Buttons */
+.task button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+}
+
+/* Completed Button */
+.complete {
+    background: #28a745;
+    color: white;
+}
+
+.complete:hover {
+    background: #218838;
+}
+
+/* Pending Button */
+.pending {
+    background: #ffc107;
+    color: #333;
+}
+
+.pending:hover {
+    background: #e0a800;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .app {
+        width: 100%;
+    }
+}
